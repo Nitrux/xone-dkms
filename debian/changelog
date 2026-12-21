@@ -1,0 +1,5 @@
+xone-dkms (0.5.8-ogc1-1+nitrux) nitrux; urgency=medium
+
+  * Package xonedo v0.5.8-ogc1 and the Xbox Wireless Adapter firmware.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 21 Dec 2026 17:41:34 -0600

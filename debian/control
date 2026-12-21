@@ -1,0 +1,15 @@
+Source: xone-dkms
+Section: non-free/kernel
+Priority: optional
+Maintainer: Uri Herrera <uri_herrera@nxos.org>
+Build-Depends: debhelper-compat (= 13), dh-sequence-dkms, dkms
+Standards-Version: 4.6.2
+Homepage: https://github.com/Nitrux/xone-dkms
+Rules-Requires-Root: no
+
+Package: xone-dkms
+Architecture: all
+Depends: ${misc:Depends}
+Description: DKMS drivers for Xbox One and Xbox Series X|S accessories
+ Provides the xone GIP bus, wireless dongle and accessory drivers from
+ xonedo, including the Xbox Wireless Adapter firmware.

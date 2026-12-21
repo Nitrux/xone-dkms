@@ -1,0 +1,21 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: xonedo
+Source: https://github.com/OpenGamingCollective/xonedo/tree/36a2a87d9d3604a8ee61f50d846cdb72d96c9f7a
+
+Files: *
+Copyright: 2021-2024 Severin von Wnuck-Lipinski
+           2023 Scott K Logan
+           Felix Fietkau, Lorenzo Bianconi and Stanislaw Gruszka
+License: GPL-2+
+ This software is distributed under the GNU General Public License,
+ version 2 or any later version.
+ .
+ On Debian systems the complete text of the GNU General Public License
+ version 2 is available in /usr/share/common-licenses/GPL-2.
+
+Files: usr/lib/firmware/xow_dongle.bin
+Copyright: Microsoft Corporation
+License: proprietary
+ The Xbox Wireless Adapter firmware is subject to Microsoft's terms of use.
+ https://www.microsoft.com/en-us/legal/terms-of-use
+Comment: https://github.com/Nitrux/storage/blob/master/Other/xone-dongle-fw/FW_ACC_00U.bin
